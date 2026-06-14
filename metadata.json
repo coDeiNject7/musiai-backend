@@ -1,0 +1,32 @@
+{
+  "songs": [
+    {
+      "song": "Bangle Bangari (From \"Ekka\")",
+      "movie": "Bangle Bangari (From \"Ekka\")",
+      "year": "2025",
+      "artists": "Charan Raj, Nagarjun Sharma, Anthony Daasan",
+      "composers": "Anthony Daasan, Charan Raj, Nagarjun Sharma",
+      "language": "kannada",
+      "duration": "264",
+      "label": "Aananda Audio Video",
+      "genre": null,
+      "youtube": "https://www.youtube.com/watch?v=dvoe_rCpkVM",
+      "file": "https://github.com/coDeiNject7/testingsong/releases/download/batch-1/Bangle.Bangari.From.quot.Ekka.quot.mp3",
+      "album_art": "https://github.com/coDeiNject7/testingsong/releases/download/batch-1/Bangle.Bangari.From.quot.Ekka.quot.jpg"
+    },
+    {
+      "song": "Nooru Janmaku",
+      "movie": "America America",
+      "year": "2020",
+      "artists": "Mano Murthy",
+      "composers": "Mano Murthy",
+      "language": "kannada",
+      "duration": "259",
+      "label": "Jhankar Music",
+      "genre": null,
+      "youtube": "https://www.youtube.com/watch?v=pFt58gtRgiM",
+      "file": "https://github.com/coDeiNject7/testingsong/releases/download/batch-1/Nooru.Janmaku.mp3",
+      "album_art": "https://github.com/coDeiNject7/testingsong/releases/download/batch-1/Nooru.Janmaku.jpg"
+    }
+  ]
+}

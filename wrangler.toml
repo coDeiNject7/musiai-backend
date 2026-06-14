@@ -1,0 +1,12 @@
+name = "musiai-backend"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+
+# The metadata.json is imported as a static asset
+# wrangler >= 3.x bundles JSON imports automatically
+
+[site]
+bucket = "./"
+
+[env.production]
+# No special env needed; keep it lean for free tier
